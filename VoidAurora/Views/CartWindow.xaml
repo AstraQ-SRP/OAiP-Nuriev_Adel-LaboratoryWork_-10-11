@@ -1,0 +1,123 @@
+﻿<Window x:Class="VoidAurora.Views.CartWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="VoidAurora | Корзина"
+        Height="760"
+        Width="1200"
+        Loaded="Window_Loaded">
+    <Window.Resources>
+        <Style TargetType="{x:Type ScrollBar}">
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="{x:Type ScrollBar}">
+                        <Grid Background="Transparent"/>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <Setter Property="Width" Value="0"/>
+            <Setter Property="Height" Value="0"/>
+            <Setter Property="Opacity" Value="0"/>
+            <Setter Property="IsHitTestVisible" Value="False"/>
+        </Style>
+    </Window.Resources>
+    <Grid Margin="18">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="VoidAurora" FontSize="28" FontWeight="Bold" />
+
+        <Border Grid.Row="1"
+                Margin="0,18,0,0"
+                Padding="18"
+                Background="{StaticResource PanelBrush}"
+                BorderBrush="{StaticResource BorderBrushDark}"
+                BorderThickness="1"
+                CornerRadius="24">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <Grid Margin="0,0,0,14">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <StackPanel>
+                        <TextBlock Text="Корзина"
+                                   FontSize="24"
+                                   FontWeight="Bold" />
+                        <TextBlock x:Name="CartInfoTextBlock"
+                                   Foreground="{StaticResource SoftTextBrush}" />
+                    </StackPanel>
+                    <Border Grid.Column="1" Background="#120F1F" CornerRadius="16" Padding="14,10">
+                        <TextBlock x:Name="TotalTextBlock" FontSize="18" FontWeight="Bold" />
+                    </Border>
+                </Grid>
+
+                <ListBox x:Name="CartListBox"
+                         Grid.Row="1"
+                         Background="Transparent"
+                         BorderThickness="0"
+                         ScrollViewer.CanContentScroll="False"
+                         VirtualizingPanel.ScrollUnit="Pixel">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <Border Margin="0,0,0,12"
+                                    Padding="14"
+                                    Background="#120F1F"
+                                    BorderBrush="{StaticResource BorderBrushDark}"
+                                    BorderThickness="1"
+                                    CornerRadius="18">
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="120" />
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="220" />
+                                        <ColumnDefinition Width="160" />
+                                    </Grid.ColumnDefinitions>
+
+                                    <Border Background="#1B1530" CornerRadius="14" Padding="8">
+                                        <Image Source="{Binding ImageUrl, Converter={StaticResource ImagePathConverter}}" Stretch="Uniform" />
+                                    </Border>
+
+                                    <StackPanel Grid.Column="1" Margin="16,0">
+                                        <TextBlock Text="{Binding ProductType}" Foreground="{StaticResource SoftTextBrush}" />
+                                        <TextBlock Text="{Binding ProductName}" FontWeight="Bold" FontSize="18" TextWrapping="Wrap" Margin="0,6,0,6" />
+                                        <TextBlock Text="{Binding UnitPrice, StringFormat={}{0:N0} ₽ за шт.}" />
+                                        <TextBlock Text="{Binding TotalPrice, StringFormat=Итого: {0:N0} ₽}" FontWeight="Bold" Margin="0,6,0,0" />
+                                    </StackPanel>
+
+                                    <StackPanel Grid.Column="2" VerticalAlignment="Center">
+                                        <TextBlock Text="Количество" Foreground="{StaticResource SoftTextBrush}" Margin="0,0,0,8" HorizontalAlignment="Center" />
+                                        <WrapPanel HorizontalAlignment="Center">
+                                            <Button Content="-" Width="48" Tag="{Binding CartItemId}" Style="{StaticResource SecondaryButtonStyle}" Click="DecreaseButton_Click" />
+                                            <Border Background="#1B1530" CornerRadius="10" Padding="18,10" Margin="8,0">
+                                                <TextBlock Text="{Binding Quantity}" FontWeight="Bold" />
+                                            </Border>
+                                            <Button Content="+" Width="48" Tag="{Binding CartItemId}" Style="{StaticResource SecondaryButtonStyle}" Click="IncreaseButton_Click" />
+                                        </WrapPanel>
+                                    </StackPanel>
+
+                                    <StackPanel Grid.Column="3" VerticalAlignment="Center">
+                                        <Button Content="Подробнее" Width="130" Tag="{Binding ProductId}" Click="OpenButton_Click" />
+                                        <Button Content="Удалить" Width="130" Style="{StaticResource DangerButtonStyle}" Tag="{Binding CartItemId}" Click="DeleteButton_Click" />
+                                    </StackPanel>
+                                </Grid>
+                            </Border>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+
+                <WrapPanel Grid.Row="2" HorizontalAlignment="Right" Margin="0,12,0,0">
+                    <Button Content="Оформление заказа" Width="190" Click="CheckoutButton_Click" />
+                    <Button Content="Закрыть" Width="140" Style="{StaticResource SecondaryButtonStyle}" Click="CloseButton_Click" />
+                </WrapPanel>
+            </Grid>
+        </Border>
+    </Grid>
+</Window>

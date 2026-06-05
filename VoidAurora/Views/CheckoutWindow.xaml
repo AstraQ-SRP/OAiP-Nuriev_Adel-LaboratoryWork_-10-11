@@ -1,0 +1,108 @@
+﻿<Window x:Class="VoidAurora.Views.CheckoutWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="VoidAurora | Оформление заказа"
+        Height="760"
+        Width="980"
+        Loaded="Window_Loaded">
+    <Window.Resources>
+        <Style TargetType="{x:Type ScrollBar}">
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="{x:Type ScrollBar}">
+                        <Grid Background="Transparent"/>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <Setter Property="Width" Value="0"/>
+            <Setter Property="Height" Value="0"/>
+            <Setter Property="Opacity" Value="0"/>
+            <Setter Property="IsHitTestVisible" Value="False"/>
+        </Style>
+    </Window.Resources>
+    <Grid Margin="18">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="VoidAurora" FontSize="28" FontWeight="Bold" />
+
+        <Border Grid.Row="1"
+                Margin="0,18,0,0"
+                Padding="18"
+                Background="{StaticResource PanelBrush}"
+                BorderBrush="{StaticResource BorderBrushDark}"
+                BorderThickness="1"
+                CornerRadius="24">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="320" />
+                </Grid.ColumnDefinitions>
+
+                <DockPanel Margin="0,0,18,0" LastChildFill="True">
+                    <TextBlock Text="Состав заказа" FontSize="24" FontWeight="Bold" Margin="0,0,0,12" DockPanel.Dock="Top"/>
+                    <ListBox x:Name="OrderItemsListBox"
+                             Background="Transparent"
+                             BorderThickness="0"
+                             ScrollViewer.CanContentScroll="False"
+                             VirtualizingPanel.ScrollUnit="Pixel">
+                        <ListBox.ItemTemplate>
+                            <DataTemplate>
+                                <Border Margin="0,0,0,10"
+                                        Padding="12"
+                                        Background="#120F1F"
+                                        BorderBrush="{StaticResource BorderBrushDark}"
+                                        BorderThickness="1"
+                                        CornerRadius="16">
+                                    <Grid>
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="90" />
+                                            <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="Auto" />
+                                        </Grid.ColumnDefinitions>
+                                        <Border Background="#1B1530" CornerRadius="12" Padding="6">
+                                            <Image Source="{Binding ImageUrl, Converter={StaticResource ImagePathConverter}}" Stretch="Uniform" />
+                                        </Border>
+                                        <StackPanel Grid.Column="1" Margin="12,0,0,0">
+                                            <TextBlock Text="{Binding ProductName}" FontWeight="Bold" TextWrapping="Wrap" />
+                                            <TextBlock Text="{Binding Quantity, StringFormat=Количество: {0}}" Foreground="{StaticResource SoftTextBrush}" Margin="0,6,0,0" />
+                                        </StackPanel>
+                                        <TextBlock Grid.Column="2" Text="{Binding TotalPrice, StringFormat={}{0:N0} ₽}" FontWeight="Bold" VerticalAlignment="Center" />
+                                    </Grid>
+                                </Border>
+                            </DataTemplate>
+                        </ListBox.ItemTemplate>
+                    </ListBox>
+                </DockPanel>
+
+                <Border Grid.Column="1" Background="#120F1F" CornerRadius="22" Padding="18">
+                    <StackPanel>
+                        <TextBlock Text="Данные заказа" FontSize="22" FontWeight="Bold" Margin="0,0,0,14" />
+                        <TextBlock Text="Адрес доставки" Foreground="{StaticResource SoftTextBrush}" Margin="0,0,0,6" />
+                        <TextBox x:Name="AddressTextBox" Height="90" AcceptsReturn="True" TextWrapping="Wrap" />
+
+                        <TextBlock Text="Способ оплаты" Foreground="{StaticResource SoftTextBrush}" Margin="0,0,0,6" />
+                        <ComboBox x:Name="PaymentMethodComboBox">
+                            <ComboBoxItem Content="Карта" IsSelected="True" />
+                            <ComboBoxItem Content="Наличные при получении" />
+                            <ComboBoxItem Content="Онлайн-перевод" />
+                        </ComboBox>
+
+                        <Border Background="#1B1530" CornerRadius="16" Padding="14" Margin="0,12,0,16">
+                            <StackPanel>
+                                <TextBlock Text="Итоговая сумма" Foreground="{StaticResource SoftTextBrush}" />
+                                <TextBlock x:Name="OrderTotalTextBlock" FontSize="24" FontWeight="Bold" Margin="0,6,0,0" />
+                            </StackPanel>
+                        </Border>
+
+                        <Button Content="Оформить заказ" Click="CreateOrderButton_Click" />
+                        <Button Content="Оплатить" IsEnabled="False" Style="{StaticResource SecondaryButtonStyle}" />
+                        <Button Content="Закрыть" Style="{StaticResource SecondaryButtonStyle}" Click="CloseButton_Click" />
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </Border>
+    </Grid>
+</Window>

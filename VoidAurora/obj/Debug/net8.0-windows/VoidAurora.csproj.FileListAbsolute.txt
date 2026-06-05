@@ -1,0 +1,420 @@
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\BraceletsImages\GreenBraceletsE.jpg
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\EarringsImages\BlackEsPantera.jpg
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\EarringsImages\BlueEsSaphire.jpg
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\EarringsImages\GreenEsK.jpg
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\EarringsImages\RedEsPomegranate.jpg
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\EarringsImages\WhiteEsM.jpg
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\NecklaceImages\BlackNecklaceC.jpg
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\NecklaceImages\WhiteNecklaceN.jpg
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\RingsImages\BlackRingP.jpg
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\RingsImages\BlueRingS.jpg
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\RingsImages\RedRingG.jpg
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\WatchImages\AudemarsPiguetWatch.jpg
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\WatchImages\CasioWatch.jpg
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\WatchImages\HamiltonWatch.jpg
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\WatchImages\PatekPhilippeWatch.jpg
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\WatchImages\RolexWatch.jpg
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\WatchImages\SeikoWatch.png
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\WatchImages\TissotWatch.jpg
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\VoidAurora.exe
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\VoidAurora.dll.config
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\VoidAurora.deps.json
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\VoidAurora.runtimeconfig.json
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\VoidAurora.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\VoidAurora.pdb
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Humanizer.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Konscious.Security.Cryptography.Argon2.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Konscious.Security.Cryptography.Blake2.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.Build.Locator.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.Formats.Asn1.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.Security.Cryptography.ProtectedData.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\VoidAurora.csproj.AssemblyReference.cache
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\AdminWindow.baml
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\CartWindow.baml
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\CheckoutWindow.baml
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\FavoritesWindow.baml
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\ForgotPasswordWindow.baml
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\LoginWindow.baml
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\ProductDetailsWindow.baml
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\ProfileWindow.baml
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\RegisterWindow.baml
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\AdminWindow.g.cs
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\CartWindow.g.cs
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\CheckoutWindow.g.cs
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\FavoritesWindow.g.cs
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\ForgotPasswordWindow.g.cs
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\LoginWindow.g.cs
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\MainWindow.g.cs
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\ProductDetailsWindow.g.cs
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\ProfileWindow.g.cs
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\RegisterWindow.g.cs
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\VoidAurora_Content.g.cs
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\VoidAurora_MarkupCompile.cache
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\VoidAurora_MarkupCompile.lref
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\App.baml
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\MainWindow.baml
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\VoidAurora.g.resources
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\VoidAurora.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\VoidAurora.AssemblyInfoInputs.cache
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\VoidAurora.AssemblyInfo.cs
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\VoidAurora.csproj.CoreCompileInputs.cache
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\VoidAurora.csproj.Up2Date
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\VoidAurora.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\refint\VoidAurora.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\VoidAurora.pdb
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\VoidAurora.genruntimeconfig.cache
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\ref\VoidAurora.dll
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\BraceletsImages\GreenBraceletsEPNG.png
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\EarringsImages\BlackEsPanteraPNG.png
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\EarringsImages\BlueEsSaphirePNG.png
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\EarringsImages\GreenEsKPNG.png
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\EarringsImages\RedEsPomegranatePNG.png
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\EarringsImages\WhiteEsMPNG.png
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\NecklaceImages\BlackNecklaceCPNG.png
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\NecklaceImages\WhiteNecklaceNPNG.png
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\RingsImages\BlackRingPPNG.png
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\RingsImages\BlueRingSPNG.png
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\RingsImages\RedRingGPNG.png
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\WatchImages\AudemarsPiguetWatchPNG.png
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\WatchImages\CasioWatchPNG.png
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\WatchImages\HamiltonWatchPNG.png
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\WatchImages\PatekPhilippeWatchPNG.png
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\WatchImages\RolexWatchPNG.png
+C:\Users\KZN\Desktop\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\WatchImages\TissotWatchPNG.png
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\BraceletsImages\GreenBraceletsE.jpg
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\BraceletsImages\GreenBraceletsEPNG.png
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\EarringsImages\BlackEsPantera.jpg
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\EarringsImages\BlackEsPanteraPNG.png
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\EarringsImages\BlueEsSaphire.jpg
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\EarringsImages\BlueEsSaphirePNG.png
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\EarringsImages\GreenEsK.jpg
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\EarringsImages\GreenEsKPNG.png
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\EarringsImages\RedEsPomegranate.jpg
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\EarringsImages\RedEsPomegranatePNG.png
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\EarringsImages\WhiteEsM.jpg
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\EarringsImages\WhiteEsMPNG.png
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\NecklaceImages\BlackNecklaceC.jpg
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\NecklaceImages\BlackNecklaceCPNG.png
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\NecklaceImages\WhiteNecklaceN.jpg
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\NecklaceImages\WhiteNecklaceNPNG.png
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\RingsImages\BlackRingP.jpg
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\RingsImages\BlackRingPPNG.png
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\RingsImages\BlueRingS.jpg
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\RingsImages\BlueRingSPNG.png
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\RingsImages\RedRingG.jpg
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\RingsImages\RedRingGPNG.png
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\WatchImages\AudemarsPiguetWatch.jpg
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\WatchImages\AudemarsPiguetWatchPNG.png
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\WatchImages\CasioWatch.jpg
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\WatchImages\CasioWatchPNG.png
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\WatchImages\HamiltonWatch.jpg
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\WatchImages\HamiltonWatchPNG.png
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\WatchImages\PatekPhilippeWatch.jpg
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\WatchImages\PatekPhilippeWatchPNG.png
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\WatchImages\RolexWatch.jpg
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\WatchImages\RolexWatchPNG.png
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\WatchImages\SeikoWatch.png
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\WatchImages\TissotWatch.jpg
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Images\WatchImages\TissotWatchPNG.png
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\VoidAurora.exe
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\VoidAurora.dll.config
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\VoidAurora.deps.json
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\VoidAurora.runtimeconfig.json
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\VoidAurora.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\VoidAurora.pdb
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Humanizer.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Konscious.Security.Cryptography.Argon2.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Konscious.Security.Cryptography.Blake2.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.Build.Locator.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.Formats.Asn1.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.Security.Cryptography.ProtectedData.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\VoidAurora.csproj.AssemblyReference.cache
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\AdminWindow.baml
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\CartWindow.baml
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\CheckoutWindow.baml
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\FavoritesWindow.baml
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\ForgotPasswordWindow.baml
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\LoginWindow.baml
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\ProductDetailsWindow.baml
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\ProfileWindow.baml
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\RegisterWindow.baml
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\AdminWindow.g.cs
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\CartWindow.g.cs
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\CheckoutWindow.g.cs
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\FavoritesWindow.g.cs
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\ForgotPasswordWindow.g.cs
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\LoginWindow.g.cs
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\MainWindow.g.cs
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\ProductDetailsWindow.g.cs
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\ProfileWindow.g.cs
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\RegisterWindow.g.cs
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\VoidAurora_Content.g.cs
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\VoidAurora_MarkupCompile.cache
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\VoidAurora_MarkupCompile.lref
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\App.baml
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\Views\MainWindow.baml
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\VoidAurora.g.resources
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\VoidAurora.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\VoidAurora.AssemblyInfoInputs.cache
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\VoidAurora.AssemblyInfo.cs
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\VoidAurora.csproj.CoreCompileInputs.cache
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\VoidAurora.csproj.Up2Date
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\VoidAurora.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\refint\VoidAurora.dll
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\VoidAurora.pdb
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\VoidAurora.genruntimeconfig.cache
+C:\Users\KZN\Desktop\2 КУРС, 2С\ОАИП\R\VoidAurora\VoidAurora\obj\Debug\net8.0-windows\ref\VoidAurora.dll

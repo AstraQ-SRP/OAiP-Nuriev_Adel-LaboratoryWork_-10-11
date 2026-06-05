@@ -1,0 +1,67 @@
+﻿<Window x:Class="VoidAurora.Views.ProfileWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="VoidAurora | Профиль"
+        Height="560"
+        Width="520"
+        ResizeMode="NoResize">
+    <Grid Margin="22">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="VoidAurora" FontSize="26" FontWeight="Bold" />
+
+        <Border Grid.Row="1"
+                Margin="0,22,0,0"
+                Padding="28"
+                Background="{StaticResource PanelBrush}"
+                BorderBrush="{StaticResource BorderBrushDark}"
+                BorderThickness="1"
+                CornerRadius="24">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <StackPanel>
+                    <TextBlock Text="Профиль пользователя"
+                               FontSize="28"
+                               FontWeight="Bold"
+                               Margin="0,0,0,18" />
+
+                    <UniformGrid Columns="2" Rows="7">
+                        <TextBlock Text="ID" Foreground="{StaticResource SoftTextBrush}" Margin="0,0,0,12" />
+                        <TextBlock x:Name="IdTextBlock" Margin="0,0,0,12" />
+
+                        <TextBlock Text="ФИО" Foreground="{StaticResource SoftTextBrush}" Margin="0,0,0,12" />
+                        <TextBlock x:Name="FullNameTextBlock" TextWrapping="Wrap" Margin="0,0,0,12" />
+
+                        <TextBlock Text="Email" Foreground="{StaticResource SoftTextBrush}" Margin="0,0,0,12" />
+                        <TextBlock x:Name="EmailTextBlock" TextWrapping="Wrap" Margin="0,0,0,12" />
+
+                        <TextBlock Text="Телефон" Foreground="{StaticResource SoftTextBrush}" Margin="0,0,0,12" />
+                        <TextBlock x:Name="PhoneTextBlock" Margin="0,0,0,12" />
+
+                        <TextBlock Text="Адрес" Foreground="{StaticResource SoftTextBrush}" Margin="0,0,0,12" />
+                        <TextBlock x:Name="AddressTextBlock" TextWrapping="Wrap" Margin="0,0,0,12" />
+
+                        <TextBlock Text="Роль" Foreground="{StaticResource SoftTextBrush}" Margin="0,0,0,12" />
+                        <TextBlock x:Name="RoleTextBlock" Margin="0,0,0,12" />
+
+                        <TextBlock Text="Дата создания" Foreground="{StaticResource SoftTextBrush}" />
+                        <TextBlock x:Name="CreatedAtTextBlock" />
+                    </UniformGrid>
+                </StackPanel>
+
+                <Button Grid.Row="1"
+                        Content="Закрыть"
+                        HorizontalAlignment="Right"
+                        Width="140"
+                        Click="CloseButton_Click" />
+            </Grid>
+        </Border>
+    </Grid>
+</Window>
